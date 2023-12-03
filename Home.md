@@ -1,7 +1,6 @@
 
 #### Table of Contents
----------------
-
+______________________
 * [blah](#testing-out-the-wiki)
 * [blah2](#hmmmm)
 
