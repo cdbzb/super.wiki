@@ -2,10 +2,11 @@
 #### Table of Contents
 ---------------
 
-* [blah](#testing out the wiki here?? Is a good place to put things?)
+* [blah](#testing-out-the-wiki)
 * [blah2](#hmmmm)
 
-# testing out the wiki here?? Is a good place to put things?
+# testing out the wiki
+Is a good place to put things?
 one
 # hmmmm
 two
